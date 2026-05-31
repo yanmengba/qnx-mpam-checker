@@ -1,0 +1,20 @@
+# Local SSL certs — never commit these
+cert.pem
+key.pem
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# Node leftovers
+node_modules/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log

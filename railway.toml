@@ -1,0 +1,11 @@
+[build]
+builder = "dockerfile"
+
+[deploy]
+restartPolicyType = "on_failure"
+restartPolicyMaxRetries = 3
+
+# Railway injects PORT automatically — no need to set it here
+# Health check: Railway pings / to confirm the service is up
+healthcheckPath = "/"
+healthcheckTimeout = 60   # seconds — allow time for first Playwright scrape

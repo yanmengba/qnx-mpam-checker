@@ -1,0 +1,20 @@
+# Exclude local SSL certs — Railway terminates SSL at its edge proxy
+cert.pem
+key.pem
+
+# Exclude local dev artifacts
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Exclude node leftovers from earlier attempt
+node_modules/
+package.json
+package-lock.json
+server.js
+
+# Exclude IDE / git
+.git/
+.gitignore
+.claude/
